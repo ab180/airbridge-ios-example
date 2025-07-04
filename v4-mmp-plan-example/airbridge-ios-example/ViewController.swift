@@ -53,7 +53,7 @@ class ViewController: UIViewController {
         
         presentAlertLabel()
     }
-
+    
     /// Displays a temporary alert label to confirm the event tracking.
     /// The label appears for 1 second with a fade in/out animation.
     private func presentAlertLabel() {
